@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Ahmed Ayman 👋
 
-<!--
-**ahmed1033792-cmd/ahmed1033792-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **AI Automation & Data Engineering** Track @ Digital Egypt Pioneers Initiative (DEPI)  
+💻 Passionate about Data Pipelines, Automation (RPA), and Machine Learning
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack & Tools
+- **Languages:** Python, C++
+- **Data & Automation:** Pandas, RegEx, TextBlob, UiPath
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+### 📌 Featured Projects
+- **[Scalable Data Cleaning Pipeline](https://github.com/ahmed1033792-cmd/scalable-data-cleaning-pipeline):** Memory-efficient Python ETL pipeline using Pandas chunking and automated data sanitization.
